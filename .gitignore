@@ -1,0 +1,8 @@
+reports/
+__pycache__/
+*.pyc
+.hypothesis/
+.pytest_cache/
+*.sqlite*
+*.egg-info/
+.venv/
